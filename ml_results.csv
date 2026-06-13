@@ -1,0 +1,4 @@
+Model,PySpark_AUC,PySpark_Acc,Sklearn_AUC,Sklearn_Acc
+Logistic Regression,0.9073,0.8774,0.6574,0.7771
+Random Forest,0.821,0.7822,0.8308,0.7834
+Naive Bayes,0.4359,0.8358,0.8909,0.8293

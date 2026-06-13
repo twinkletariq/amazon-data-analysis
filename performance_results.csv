@@ -1,0 +1,10 @@
+Operation,Pandas,PySpark,PySpark_Faster,Speedup
+Average Calc,0.0085,0.374,False,0.02
+Complex Agg,0.0953,0.4891,False,0.19
+Data Loading,2.8509,2.4452,True,1.17
+Filter,0.1485,0.2108,False,0.7
+GroupBy Count,0.0094,1.6145,False,0.01
+ML: Logistic Reg,4.1666,90.4973,False,0.05
+ML: Naive Bayes,0.1777,73.1304,False,0.0
+ML: Random Forest,9.5895,279.8847,False,0.03
+Preprocessing,11.251,22.9973,False,0.49
